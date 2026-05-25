@@ -1,0 +1,6 @@
+{
+  "name": "Quinta Romero - Local de Eventos de Lujo",
+  "description": "Alquiler de local para eventos premium en finca privada de lujo ubicada en Quinta Romero, Santa Cruz de la Sierra, Bolivia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
